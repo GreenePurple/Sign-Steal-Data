@@ -778,5 +778,10 @@
     "date": "2027-01-02",
     "targetId": 545361,
     "name": "Mike Trout"
+  },
+  {
+    "date": "2027-01-03",
+    "targetId": 665489,
+    "name": "Vladimir Guerrero Jr."
   }
 ]
